@@ -26,6 +26,18 @@
     "icon_path": "/static/images/1761104832550187000.webp"
   },
   {
+    "name": "Floo MCP Server via the Streamable HTTP Protocol",
+    "port": 0,
+    "init_script": "#!/bin/bash\n# init script\necho ''Initialization completed.''",
+    "command": "",
+    "startup_timeout": 0,
+    "running_timeout": 0,
+    "access_type": "proxy",
+    "mcp_protocol": "streamable-http",
+    "mcp_servers": "{\"mcpServers\": {\"floo\": {\"url\": \"https://api.getfloo.com/mcp\", \"headers\": {\"Authorization\": \"Bearer <redacted>\"}}}}",
+    "notes": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP.\nTo obtain the KEY (API Key): sign up at https://getfloo.com and replace YOUR_FLOO_KEY in the Authorization header with your Floo API key. Docs: https://getfloo.com/docs/guides/mcp"
+  },
+  {
     "name": "AutoNavi Maps MCP Server (Map Control Protocol Server) via the SSE Protocol - MCP Official Example",
     "port": 0,
     "init_script": "#!/bin/bash\n# init script\necho ''Initialization completed.''",
